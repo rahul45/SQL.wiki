@@ -8,14 +8,14 @@ CommandS:
        ); 
 
 
-`CREATE TABLE STATION(`
-  `ID number not null,`
-  `city varchar(21),`
-`state varchar(22),`
-`lat_n number,`
-`long_n number`
-`Constraint `
-`); `
+    CREATE TABLE STATION(
+        ID number not null,
+        city varchar(21),
+        state varchar(22),
+        lat_n number,
+        long_n number,
+        primary key(ID)
+     ); 
 
 
 ***
